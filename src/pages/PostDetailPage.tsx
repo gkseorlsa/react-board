@@ -14,9 +14,9 @@ export default function PostDetailPage() {
 
     return (
         <>
-            <h1>{post?.title}</h1>
+            <h1>{post.title}</h1>
             <p>{new Date(post.created_at).toLocaleDateString()}</p>
-            <div>{post?.content}</div>
+            <div>{post.content}</div>
         </>
     )
 }
