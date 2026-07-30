@@ -10,7 +10,7 @@ export default function PostDetailPage() {
     })
 
     if (isLoading) return <div>로딩 중...</div>
-    if (error) return <div>게시글을 찾을 수 없습니다.</div>
+    if (error || !post) return <div>게시글을 찾을 수 없습니다.</div>
 
     return (
         <>
